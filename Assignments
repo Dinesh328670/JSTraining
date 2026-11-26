@@ -613,13 +613,13 @@ Requirements:
 • Return the result.  
 • Call the function and print the result. 
 
-2. Check Test Status 
+2.Check Test Status 
 Create a function checkTestStatus() that accepts a test score. 
 Rules: 
 • Score >= 40 → "PASS"  
 • Score < 40 → "FAIL" 
 
-3. Validate Username 
+3.Validate Username 
 Create a function validateUsername(username). 
 Rules: 
 • Username must not be empty.  
@@ -627,7 +627,7 @@ Rules:
 • Return true if valid.  
 • Return false otherwise. 
 
-4. Validate Login Credentials 
+4.Validate Login Credentials 
 Problem Statement: 
 Create a JavaScript function validateLogin() that accepts a 
 username and password. The function should validate the 
@@ -640,7 +640,7 @@ Requirements:
 • Return "Login Successful" when both are correct.  
 • Otherwise, return "Invalid Username or Password". 
 
-5. Validate Password 
+5.Validate Password 
 Problem Statement: 
 Create a function validatePassword() that accepts a 
 password and validates it based on the following 
@@ -651,7 +651,7 @@ conditions:
 The function should return true if the password is valid; 
 otherwise, return false. 
 
-6. Browser Test Using Callback 
+6.Browser Test Using Callback 
 Problem Statement: 
 Create a function runBrowserTest() that accepts a browser 
 name and a callback function. 
@@ -664,7 +664,7 @@ Requirements:
 • Pass the browser name and test result to the callback.  
 • Display the result. 
 
-7. Display Browser Names Using forEach() 
+7.Display Browser Names Using forEach() 
 Problem Statement: 
 Create an array containing the following browser names: 
 Chromium 
@@ -679,7 +679,7 @@ Requirements:
 • Pass a callback function to forEach().  
 • Do not use a traditional for loop. 
 
-8. Calculate Final Prices Using map() 
+8.Calculate Final Prices Using map() 
 Problem Statement: 
 Create an array containing product prices: 
 1000, 2000, 3000, 4000 
@@ -689,7 +689,8 @@ The function should return a new array containing the
 updated prices. 
 Expected Output: 
 [1180, 2360, 3540, 4720] 
-9. Filter Failed Test Cases 
+
+9.Filter Failed Test Cases 
 Problem Statement: 
 Create an array of test case objects containing the test 
 name and test status. 
@@ -703,3 +704,87 @@ Example:
 Use the filter() method with a callback function to return 
 only the failed test cases.
 
+Assignments On Encapsulation
+------------------------------
+1. Student Record System  
+Problem Statement:  
+Create a Student class that uses encapsulation to protect its data. The 
+class should have the following  
+private fields:  
+• name (String)  
+• rollNumber (int)  
+• grade (char)  
+Provide appropriate getter and setter methods to access and modify 
+the values. Also, create method  
+that:  
+• Creates a new student object  
+• Sets the data using setters  
+• Displays the data using getters  
+and test it in separate class 
+
+2. Online Shopping – Product Class 
+Problem Statement 
+Build a JavaScript class Product that stores the following product 
+details: 
+• productId – number 
+• productName – string 
+• price – number 
+• quantityInStock – number 
+Requirements 
+1. All fields must be private using JavaScript private fields (#). 
+2. Provide public getters and setters for all fields. 
+3. Add validation to the setters: 
+o price must be greater than 0. 
+o quantityInStock must be 0 or greater. 
+4. productName should not be empty. 
+5. Create an object of the Product class. 
+6. Use the public setters to set or modify product details. 
+7. Use the public getters to retrieve and display product details. 
+8. Try accessing a private field directly from outside the class and 
+observe what happens. 
+
+Problem 3: Bank Account 
+Create a BankAccount class. 
+Requirements: 
+• Create a private variable #balance.  
+• Create methods:  
+o deposit(amount)  
+o withdraw(amount)  
+o getBalance()  
+• The balance should not be directly accessible from outside the 
+class.  
+• Prevent withdrawal if the amount is greater than the available 
+balance 
+
+Problem 4: Student Marks 
+Create a Student class. 
+Requirements: 
+• Private property: #marks  
+• Method: setMarks(marks)  
+• Method: getMarks()  
+• Marks must be between 0 and 100.  
+• Invalid marks should not be stored.
+
+Assignments on Inheritance
+===================================
+1. Basic Inheritance – Employee
+Question
+Create a Person class with a name property and a displayName() method.
+Create an Employee class that extends Person and adds an employeeId.
+Display the employee's name and ID.
+
+2. super to Call Parent Method
+Question
+Create a Vehicle class with a start() method.
+Create a Car class that extends Vehicle.
+Override the start() method in Car, but also call the parent start() method using super.
+
+3. E-Commerce Scenario
+Question
+Create a Product class with:
+- product name
+- price
+- displayProduct() method
+Create an ElectronicProduct class that extends Product and adds:
+- warranty
+Use super() to initialize the parent properties.
