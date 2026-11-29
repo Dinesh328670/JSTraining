@@ -1,19 +1,13 @@
 {
-  "name": "jsproject",
+  "name": "javascriptforautomationsa20266",
+  "author": "Priyanka Nigade",
   "version": "1.0.0",
-  "description": "",
-  "main": "DataTypes.js",
+  "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Dinesh328670/JSTraining.git"
-  },
   "keywords": [],
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Dinesh328670/JSTraining/issues"
-  },
-  "homepage": "https://github.com/Dinesh328670/JSTraining#readme"
+  "license": "ISC",
+  "description": "This is Javascript project for Automation"
 }
